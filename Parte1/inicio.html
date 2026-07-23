@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>VitLine - Inicio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- PARTE 1: HTML original extraído del repositorio VitLine, sin CSS ni JS -->
+</head>
+<body>
+
+<!-- VIDEO FONDO -->
+<video autoplay loop muted playsinline>
+  <source src="../assets/fondoinicio5.mp4" type="video/mp4">
+</video>
+
+<!-- HEADER -->
+<header>
+    <div>
+        <nav>
+            <div>
+                <a href="inicio.html">
+                    <img src="../assets/logocontexto.png" alt="VITLINE Logo">
+                </a>
+            </div>
+            <ul>
+                <div>
+                    <li><a href="login.html">Iniciar Sesión</a></li>
+                    <li><a href="registrarse.html">Registrarse</a></li>
+                </div>
+
+                <li>
+                    <a href="#">Categorías ▼</a>
+                    <div>
+                        <div>
+                            <div>
+                                <h3>✈️ Vuelos</h3>
+                                <div>
+                                    <label>Destino</label>
+                                    <select>
+                                        <option>Todos los destinos</option>
+                                        <option>París, Francia</option>
+                                        <option>Tokio, Japón</option>
+                                        <option>Nueva York, EE.UU.</option>
+                                        <option>Barcelona, España</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label>Origen</label>
+                                    <select>
+                                        <option>Medellín, Colombia</option>
+                                        <option>Bogotá, Colombia</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <h3>🏨 Hospedajes</h3>
+                                <div>
+                                    <label>Ciudad</label>
+                                    <select>
+                                        <option>Todas las ciudades</option>
+                                        <option>París</option>
+                                        <option>Tokio</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <h3>🔍 Filtros</h3>
+                                <div>
+                                    <label>Rango de precio</label>
+                                    <div>
+                                        <input type="number" placeholder="Mín">
+                                        <span>-</span>
+                                        <input type="number" placeholder="Máx">
+                                    </div>
+                                </div>
+                                <button>Buscar</button>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li><a href="agenda.html">Agenda</a></li>
+                <li><a href="vitcard.html">VitCard</a></li>
+                <li><a href="planes.html">Planes</a></li>
+            </ul>
+            <button id="theme-toggle">🌙</button>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section>
+  <div>
+    <div>
+      <div>
+        <div>
+          <img src="../assets/logosintexto.png" alt="VITLINE Logo">
+        </div>
+        <div>
+          <h1>Viaja sin límites con VITLINE</h1>
+          <p>Plataforma de viajes innovadora, diseñada para hacer tus viajes más fáciles y cómodos.</p>
+        </div>
+      </div>
+
+      <div>
+        <div>
+          <img src="../assets/paris-francia.jpg" alt="París, Francia">
+          <div>
+            <h3>París, Francia</h3>
+            <p>Desde $1,250 USD</p>
+            <a href="planes.html">Más Información</a>
+          </div>
+        </div>
+
+        <div>
+          <img src="../assets/tokyo-japon.jpg" alt="Tokio, Japón">
+          <div>
+            <h3>Tokio, Japón</h3>
+            <p>Desde $1,800 USD</p>
+            <a href="planes.html">Más Información</a>
+          </div>
+        </div>
+
+        <div>
+          <img src="../assets/nueva-york-eeuu.jpg" alt="Nueva York, EE.UU.">
+          <div>
+            <h3>Nueva York, EE.UU.</h3>
+            <p>Desde $950 USD</p>
+            <a href="planes.html">Más Información</a>
+          </div>
+        </div>
+
+        <div>
+          <img src="../assets/barcelona-espana.jpg" alt="Barcelona, España">
+          <div>
+            <h3>Barcelona, España</h3>
+            <p>Desde $1,100 USD</p>
+            <a href="planes.html">Más Información</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <a href="planes.html">Explorar Todos los Destinos</a>
+        <a href="#vitcard-section">Conoce VitCard</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VITCARD HERO -->
+<section id="vitcard-section">
+  <div>
+    <div>
+      <div>
+        <span>💳 Nueva forma de viajar</span>
+        <h2>VitCard: Tu pasaporte al mundo</h2>
+        <p>La tarjeta de transporte global que revoluciona tus viajes. Paga en más de 150 países,
+          acumula millas, accede a salas VIP y disfruta de beneficios exclusivos en cada destino.</p>
+
+        <div>
+          <div>
+            <span>🌍</span>
+            <div>
+              <h4>Uso Mundial</h4>
+              <p>Aceptada en 150+ países</p>
+            </div>
+          </div>
+          <div>
+            <span>✈️</span>
+            <div>
+              <h4>Acumula Millas</h4>
+              <p>Por cada compra realizada</p>
+            </div>
+          </div>
+          <div>
+            <span>🎁</span>
+            <div>
+              <h4>Beneficios Premium</h4>
+              <p>Descuentos y accesos VIP</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div>
+            <span>Digital</span>
+            <span>$29 USD</span>
+            <p>Activación inmediata</p>
+            <a href="vitcard.html">Obtener Digital</a>
+          </div>
+          <div>
+            <span>Física</span>
+            <span>$49 USD</span>
+            <p>Envío incluido</p>
+            <a href="vitcard.html">Obtener Física</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div>
+          <div>
+            <div>
+              <div></div>
+              <div>VitCard</div>
+              <div>•••• •••• •••• 4826</div>
+              <div>
+                <span>TITULAR</span>
+                <span>TU NOMBRE</span>
+              </div>
+              <div>
+                <span>VÁLIDA</span>
+                <span>12/28</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ¿POR QUÉ VITLINE? -->
+<section>
+  <div>
+    <h2>¿Por qué volar con VitLine?</h2>
+    <p>Más que una aerolínea, tu compañero de viajes</p>
+    <div>
+      <div>
+        <div>🛡️</div>
+        <h3>Seguridad Garantizada</h3>
+        <p>Certificaciones internacionales y protocolos de seguridad de nivel mundial</p>
+      </div>
+      <div>
+        <div>💺</div>
+        <h3>Confort Superior</h3>
+        <p>Asientos ergonómicos con más espacio y entretenimiento a bordo</p>
+      </div>
+      <div>
+        <div>⚡</div>
+        <h3>Check-in Rápido</h3>
+        <p>Proceso digitalizado en menos de 2 minutos desde tu dispositivo</p>
+      </div>
+      <div>
+        <div>🌟</div>
+        <h3>Atención 24/7</h3>
+        <p>Soporte personalizado en tu idioma en cualquier momento</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINOS POPULARES -->
+<section>
+  <div>
+    <h2>Destinos más reservados</h2>
+    <div>
+      <div>
+        <img src="../assets/paris-francia.jpg" alt="París">
+        <div>
+          <span>🇫🇷 Europa</span>
+          <h3>París</h3>
+          <p>La ciudad del amor te espera con su encanto único</p>
+          <div>
+            <span>⭐ 4.9/5</span>
+            <span>✈️ Vuelo directo</span>
+            <span>💰 Desde $1,250</span>
+          </div>
+          <a href="planes.html">Explorar →</a>
+        </div>
+      </div>
+      <div>
+        <img src="../assets/tokyo-japon.jpg" alt="Tokio">
+        <div>
+          <span>🇯🇵 Asia</span>
+          <h3>Tokio</h3>
+          <p>Modernidad y tradición en perfecta armonía</p>
+          <div>
+            <span>⭐ 4.8/5</span>
+            <span>✈️ 1 escala</span>
+            <span>💰 Desde $1,800</span>
+          </div>
+          <a href="planes.html">Explorar →</a>
+        </div>
+      </div>
+      <div>
+        <img src="../assets/nueva-york-eeuu.jpg" alt="Nueva York">
+        <div>
+          <span>🇺🇸 América</span>
+          <h3>Nueva York</h3>
+          <p>La ciudad que nunca duerme llama tu nombre</p>
+          <div>
+            <span>⭐ 4.9/5</span>
+            <span>✈️ Vuelo directo</span>
+            <span>💰 Desde $950</span>
+          </div>
+          <a href="planes.html">Explorar →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS A BORDO -->
+<section>
+  <div>
+    <div>
+      <div>
+        <span>✨ Premium Experience</span>
+        <h2>Servicios a bordo diseñados para ti</h2>
+        <p>Disfruta de una experiencia única desde el momento que subes al avión.
+           Cada detalle pensado para tu comodidad.</p>
+        <div>
+          <div>
+            <div>🍽️</div>
+            <div>
+              <h4>Gastronomía Premium</h4>
+              <p>Menús diseñados por chefs internacionales con opciones vegetarianas y veganas</p>
+            </div>
+          </div>
+          <div>
+            <div>📺</div>
+            <div>
+              <h4>Entretenimiento HD</h4>
+              <p>Pantallas táctiles con películas, series, música y juegos actualizados</p>
+            </div>
+          </div>
+          <div>
+            <div>📶</div>
+            <div>
+              <h4>WiFi de Alta Velocidad</h4>
+              <p>Mantente conectado durante todo el vuelo con internet ultra rápido</p>
+            </div>
+          </div>
+          <div>
+            <div>🛌</div>
+            <div>
+              <h4>Asientos Reclinables</h4>
+              <p>Descansa cómodamente con hasta 160° de reclinación en clase business</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div>
+          <img src="../assets/tokyo-japon.jpg" alt="Interior del avión">
+          <div>
+            <h4>⭐ Valoración Promedio</h4>
+            <div>
+              <span>4.9</span>
+              <span>★★★★★</span>
+            </div>
+            <p>Basado en 50,000+ opiniones</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOSPEDAJES -->
+<section>
+  <div>
+    <h2>Hospedajes Recomendados</h2>
+    <p>Hoteles verificados con las mejores calificaciones</p>
+    <div>
+      <div>
+        <div>
+          <img src="../assets/paris-francia.jpg" alt="Hotel Eiffel Tower View">
+          <div>⭐ 4.8/5</div>
+          <div>
+            <h5>Hotel Eiffel Tower View</h5>
+            <p>Vista panorámica a la Torre Eiffel, habitaciones modernas.</p>
+            <p>$150/noche</p>
+            <a href="planes.html">Ver Detalles</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div>
+          <img src="../assets/tokyo-japon.jpg" alt="Tokyo Sky Hotel">
+          <div>⭐ 4.9/5</div>
+          <div>
+            <h5>Tokyo Sky Hotel</h5>
+            <p>Hotel urbano con vistas a la ciudad, cerca de centros comerciales.</p>
+            <p>$200/noche</p>
+            <a href="planes.html">Ver Detalles</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div>
+          <img src="../assets/nueva-york-eeuu.jpg" alt="NY Central Park Inn">
+          <div>⭐ 4.7/5</div>
+          <div>
+            <h5>NY Central Park Inn</h5>
+            <p>Alojamiento cómodo cerca del Central Park, ideal para familias.</p>
+            <p>$180/noche</p>
+            <a href="planes.html">Ver Detalles</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section>
+  <div>
+    <h2>Lo que dicen nuestros viajeros</h2>
+    <div>
+      <div>
+        <div>★★★★★</div>
+        <p>"La mejor experiencia de vuelo que he tenido. El servicio a bordo es excepcional y la VitCard me ahorró mucho dinero."</p>
+        <div>
+          <div>M</div>
+          <div>
+            <h5>María González</h5>
+            <p>Viajera frecuente</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div>★★★★★</div>
+        <p>"Proceso de reserva súper fácil y precios competitivos. Los asientos son cómodos y el WiFi funciona perfectamente."</p>
+        <div>
+          <div>J</div>
+          <div>
+            <h5>Juan Pérez</h5>
+            <p>Ejecutivo</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div>★★★★★</div>
+        <p>"Recomiendo VitLine al 100%. La atención al cliente es increíble y siempre están dispuestos a ayudar."</p>
+        <div>
+          <div>A</div>
+          <div>
+            <h5>Ana Martínez</h5>
+            <p>Blogera de viajes</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section>
+  <div>
+    <div>
+      <div>
+        <h2>¿Listo para tu próxima aventura?</h2>
+        <p>Suscríbete y recibe ofertas exclusivas, descuentos y noticias sobre nuevos destinos</p>
+        <div>
+          <input type="email" placeholder="Tu correo electrónico">
+          <button>Suscribirme</button>
+        </div>
+        <p>Al suscribirte aceptas recibir comunicaciones de VitLine. Puedes cancelar en cualquier momento.</p>
+      </div>
+      <div>
+        <div>✈️</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div>
+      <div>
+        <img src="../assets/logocontexto.png" alt="VitLine Logo">
+        <p>Tu compañero de viajes hacia cualquier destino del mundo.</p>
+        <div>
+          <a href="#">📘 Facebook</a>
+          <a href="#">📷 Instagram</a>
+          <a href="#">🐦 Twitter</a>
+          <a href="#">▶️ YouTube</a>
+        </div>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <a href="#">Sobre Nosotros</a>
+        <a href="#">Nuestro Equipo</a>
+        <a href="#">Carreras</a>
+        <a href="#">Prensa</a>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <a href="planes.html">Vuelos</a>
+        <a href="#">Hospedajes</a>
+        <a href="vitcard.html">VitCard</a>
+        <a href="#">Seguros</a>
+      </div>
+      <div>
+        <h4>Soporte</h4>
+        <a href="#">Centro de Ayuda</a>
+        <a href="#">Políticas</a>
+        <a href="#">Términos</a>
+        <a href="#">Contacto</a>
+      </div>
+    </div>
+    <div>
+      <p>&copy; 2026 VitLine Airlines. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
